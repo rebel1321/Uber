@@ -375,6 +375,4 @@ useGSAP(() => {
     </div>
   );
 };
-
 export default Home;
-// 5:15:00
